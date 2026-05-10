@@ -1,0 +1,33 @@
+# ── Node ──────────────────────────────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ── Environment variables — NEVER commit ──────────────────────────────────────
+.env
+.env.local
+.env.production
+.env.staging
+backend/.env
+frontend/.env
+
+# ── Build outputs ─────────────────────────────────────────────────────────────
+dist/
+dist-ssr/
+frontend/dist/
+.vite/
+
+# ── Uploads / temp ────────────────────────────────────────────────────────────
+uploads/
+tmp/
+*.pem
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+logs/
+*.log
+
+# ── OS / Editor ───────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/settings.json
